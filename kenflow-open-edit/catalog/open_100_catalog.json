@@ -1,0 +1,1911 @@
+{
+  "version": "0.16",
+  "tier": "free_open",
+  "total": 100,
+  "count2D": 90,
+  "count25D": 10,
+  "items": [
+    {
+      "code": "SC-ink-press",
+      "name": "Ink Press · 纸墨产品宣传片",
+      "desc": "品牌开场、软件功能分镜、纸面字卡、成果收束。原始 AiflPromo 模板预览。",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "全屏动效",
+      "tags": [
+        "2.5D",
+        "放大",
+        "文字",
+        "软件宣传片",
+        "纸墨质感"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/ink-press/src",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "SC-assemble-then-type-flyin",
+      "name": "页面组件组装与文字落版",
+      "desc": "页面/海报\"自己长出来\"的开场；排版类产品的能力展示；从骨架到成稿的两段式叙事 空的暗底网格上，无文字的组件骨架先从四面八方飞入贴合；随后各处文字逐字从 3D 空间旋转着飞来落位，先大标题后小标注，全部落位后页面成形",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "全屏动效",
+      "tags": [
+        "2.5D",
+        "卡片",
+        "数据",
+        "文字",
+        "特效"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "SC-card-flip-reveal",
+      "name": "card-flip-reveal · 功能卡立体翻面揭晓",
+      "desc": "\"功能→成果\"的成对叙事：一排功能卡逐张翻出各自的指标/结论；元素级转场卡 功能卡 3D 翻面揭示——卡片沿 Y 轴翻 180°，正面 UI 翻到侧棱最薄处掠过一道随角度移动的受光，背面揭出大号结论数字，逐张错峰扫过整排",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "转场与氛围",
+      "tags": [
+        "2.5D",
+        "卡片",
+        "切换",
+        "转场",
+        "卡片翻转"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/transition/card-flip-reveal/CardFlipReveal.tsx",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "SC-cloner-depth-echo",
+      "name": "cloner-depth-echo · 主卡纵深克隆分身合体",
+      "desc": "\"多副本/多租户/规模感/批量处理\"卖点；一镜讲完\"一个=很多\" 克隆纵队——主卡瞬间\"复印\"出 7 个半透明分身沿斜向纵深排开成队，停一拍后全体加速吸回本体合一+弹跳",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "全屏动效",
+      "tags": [
+        "2.5D",
+        "界面入场",
+        "纵深克隆",
+        "多层分身",
+        "批量规模"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "SC-dataviz-landscape-open",
+      "name": "dataviz-landscape-open · 暗场数据流线地景飞越",
+      "desc": "品牌级抽象开场（\"数据宇宙\"隐喻），接亮场产品段或字标；与 glow-flyline-moves 分工：那卡是段落内卡片之间的连线叙事，本卡是开场专用的全画幅地景 暗场支流线束地景开场——多条流线汇入主干、虚构 ID 标签浮在线上、相机重景深低速飞越",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "全屏动效",
+      "tags": [
+        "2.5D",
+        "数据",
+        "开场",
+        "数据流线",
+        "景深飞越"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "SC-deck-deal-flyin",
+      "name": "deck-deal-flyin · 桌面牌堆发牌铺满网格",
+      "desc": "展示\"内容量大/源源不断汇入\"的列表页与卡片墙；建立信息密度的第一印象 暗色石墨桌面上的实体牌堆特写环绕开局，灯从牌堆亮到旁边的页面板，一摞卡像发牌一样硬加速甩进网格，相机追着发牌升起后仰、落在整块满板的跑道式俯瞰上定格",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "全屏动效",
+      "tags": [
+        "2.5D",
+        "卡片",
+        "界面入场",
+        "发牌入场",
+        "卡片网格"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/ui-entrance/deck-deal-flyin/DeckDealFlyin.tsx",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "SC-depth-layer-moves",
+      "name": "multiplane · 多层视差滑轨纵深横移",
+      "desc": "平面截图要\"有厚度\"的段落：卡组 / 列表 / 整页的横向巡览 分层深度运镜——多层视差滑轨：3 层速度梯度横移出纵深，滑轨落定时主角浮起",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "全屏动效",
+      "tags": [
+        "2.5D",
+        "运镜",
+        "多层视差",
+        "深度横移",
+        "主角浮起"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/_legacy/camera/depth-layer-moves/DollyZoomReal.tsx",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "SC-document-typewriter-reveal",
+      "name": "document-typewriter-reveal · 悬浮文档自写拉远揭示",
+      "desc": "文档/报告/笔记类功能镜头；信息密度最高的一拍 悬浮在暗场里的整页真排版文档窗口在光标后自己\"写\"出来、侧栏跟进、历史条目逐个落入轨道，相机从斜侧标题特写一路后撤到全窗",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "全屏动效",
+      "tags": [
+        "2.5D",
+        "文字",
+        "文字动效",
+        "文档打字",
+        "斜侧拉远"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "SC-element-body-moves",
+      "name": "contact-shadow-lift · 卡片离面抬升接触阴影",
+      "desc": "给\"位置在变\"之外补\"身体在变\"：卡片点名给悬浮证据；配 2.5D 运镜与逐张点名 元素身体感——contact-shadow-lift 接触阴影离面抬升：卡抬起时桌上的阴影同步放大变淡，纸片离桌被阴影证明",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "全屏动效",
+      "tags": [
+        "2.5D",
+        "卡片",
+        "界面入场",
+        "离面悬浮",
+        "接触阴影"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/_legacy/ui-entrance/element-body-moves/AxialStretch.tsx",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "SC-flying-words",
+      "name": "flying-words · 关键词纵深隧道无缝穿越",
+      "desc": "关键词云/能力清单的动态背景；片头片尾的\"信息量\"垫底层；需要纵深穿越感的转场 22 个关键词按黄金角铺在扁椭圆截面上，沿 z 轴从远处飞到相机前擦身而过，透明度走 [0,1,0.5,0.2,0] 生命曲线，跑满 2 整圈首尾无缝",
+      "category": "产品运镜镜头卡",
+      "dimension": "2.5D",
+      "usage": "全屏动效",
+      "tags": [
+        "2.5D",
+        "文字",
+        "文字动效",
+        "词云隧道",
+        "纵深穿越"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2.5d-scenes/typography/flying-words/FlyingWords.tsx",
+      "license": "Apache-2.0 (Video Shotcraft)"
+    },
+    {
+      "code": "OP-bar-race",
+      "name": "Bar chart race · 动态历年排名反超条形竞赛",
+      "desc": "横向排名条随时间节点平滑增长与上下超车换位，数值实时滚动且背景浮现大号年份季度水印，适合展示行业格局洗牌、销量榜单与份额变迁。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "数据图表",
+        "条形竞赛"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/bar-race.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-bubble-scatter-grow",
+      "name": "Bubble scatter grow · 三维变量气泡散点分布生长",
+      "desc": "坐标轴与网格淡入后，不同分组颜色的圆气泡按横纵坐标位置从左至右按面积比例生长弹出并自动避让标签，适合市场规模、增速与利润多维横比。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "对比",
+        "数据图表"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/bubble-scatter-grow.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-budget-envelope-split",
+      "name": "Budget envelope split · 收入分流信封预算拆解图",
+      "desc": "顶部总收入条分流出金币沿虚线落入下方各分类纸质信封，信封翻盖抽出金额占比纸条直至待分配余额归零，适合资金分配、成本拆解与理财科普。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "分屏",
+        "数据",
+        "文字",
+        "数据图表"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/budget-envelope-split.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-donut-breakdown",
+      "name": "Donut breakdown · 环形占比扇区顺时针展开图",
+      "desc": "圆环图各扇区顺时针依次扫出并显示百分比，中心滚动总计数字且重点扇区可单独弹出高亮，支持透明叠加，适合营收构成、渠道占比与份额拆解。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "划线",
+        "数据",
+        "文字",
+        "数据图表"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/donut-breakdown.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-funnel-conversion",
+      "name": "Funnel conversion · 逐级收窄销售转化漏斗图",
+      "desc": "自上而下按比例逐层收窄展开的转化漏斗，右侧滚动人数、层间弹出转化率胶囊并在底部汇总总转化率，适合获客漏斗、下单与留存分析。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "数据图表",
+        "转化漏斗"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/funnel-conversion.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-gauge-kpi-dial",
+      "name": "Gauge KPI dial · 核心指标分区指针仪表盘",
+      "desc": "彩色区间表盘顺次展开刻度，指针带微过冲摆向目标值，中央大字同步按对应健康区间变色滚动计数，适合转化率、健康分与单指标亮剑。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "数据图表",
+        "指针仪表盘"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/gauge-kpi-dial.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-heatmap-calendar",
+      "name": "Heatmap calendar · 全年活跃度方格热力日历",
+      "desc": "按天排列的圆角方格从左至右弹出并按活跃度深浅着色，自动统计累计数据并用脉冲光环圈出最高产单日，适合打卡复盘、开发提交与销售日历。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "数据图表",
+        "热力日历"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/heatmap-calendar.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-progress-rings-stats",
+      "name": "Progress rings stats · 多组圆环进度扫出统计图",
+      "desc": "圆头进度环顺时针扫向各自百分比并同步滚动数字，支持独立圆环网格或带总完成率的同心圆环布局，适合多项目完成率与配额达标汇报。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "数据图表",
+        "环形进度"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/progress-rings-stats.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-pros-cons-columns",
+      "name": "Pros and cons columns · 红绿优缺点双栏对照清单",
+      "desc": "左绿右红两张优缺点清单卡交替滑入条目，逐条动态描出绿色对勾与红色叉号，结尾弹出定论胶囊，适合产品测评优劣盘点与选型建议。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "对比",
+        "数据图表"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/pros-cons-columns.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-radar-compare",
+      "name": "Radar compare · 多维雷达图对比",
+      "desc": "同心网格与维度轴渐显，多组多边形从中心向外展开并滚动计分，适合产品横评、方案对比与能力模型展示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "对比",
+        "数据图表"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/radar-compare.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-sankey-flow",
+      "name": "Sankey flow · 桑基流向分布图",
+      "desc": "分列节点柱依次生长，按权重粗细着色的弧形流带横向贯通并支持单节点高亮，适合流量转化、预算分配与资金去向拆解。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "划线",
+        "数据",
+        "文字",
+        "数据图表"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/sankey-flow.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-stacked-area-flow",
+      "name": "Stacked area flow · 堆叠面积趋势流图",
+      "desc": "平滑堆叠面积层随虚线游标从左向右擦除展开，实时汇总总额并同步滚动图例数值，适合营收构成、流量来源与趋势占比演变。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "切换",
+        "数据",
+        "文字",
+        "数据图表"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/stacked-area-flow.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-step-process-numbered",
+      "name": "Numbered step process · 蜿蜒路径编号步骤图",
+      "desc": "引导路径蜿蜒串联带图标的编号节点，路径抵达时节点弹跳并浮现标题与说明，适合工作流拆解、新手引导与三步实操教程。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "工作流",
+        "数据",
+        "文字",
+        "数据图表"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/step-process-numbered.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-treemap-split",
+      "name": "Treemap split · 矩形树图占比拆分",
+      "desc": "整块色域按数值比例层层切分为大小矩形，逐块滚动显示数值与占比并支持重点高亮，适合预算拆解、市值分布与份额构成展示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "分屏",
+        "划线",
+        "数据",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/treemap-split.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-waterfall-bridge",
+      "name": "Waterfall bridge · 瀑布桥接增减图",
+      "desc": "从期初总额出发，悬浮增减柱沿虚线逐级生长并滚动正负差值，最终汇出期末总额，适合营收利润归因、预算偏差与变动拆解。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "数据图表",
+        "瀑布图"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/data/waterfall-bridge.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-form-fill-submit",
+      "name": "Form fill and submit · 表单自动填写提交",
+      "desc": "表单输入框自动聚焦打字、勾选复选框，光标滑向按钮点击加载并切换为提交成功状态，适合注册预约流程演示与软件上手讲解。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "放大",
+        "工作流",
+        "切换",
+        "数据"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/document/form-fill-submit.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-nutrition-facts-label",
+      "name": "Nutrition facts label (count-up) · 营养成分表滚动计数",
+      "desc": "印刷风营养标签粗线绘出后，热量、营养素含量与每日占比从零依次递增并高亮重点行，宽屏附带营养环形图，适合食品饮品与健康科普。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "划线",
+        "数据",
+        "文字",
+        "文档演示"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/document/nutrition-facts-label.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-receipt-print",
+      "name": "Receipt print · 热敏小票逐行吐纸打印",
+      "desc": "热敏打印机从出纸口逐行向上吐出账单，依次印出抬头、明细、高亮总计与条形码，适合订单确认、成本账单拆解与消费金融视频。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "视频",
+        "划线",
+        "文字",
+        "文档演示"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/document/receipt-print.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-emote-pop",
+      "name": "Emote pop · 手绘表情符号气泡弹出",
+      "desc": "感叹号、问号、灯泡、爱心、汗滴与音符等手绘涂鸦反应图标在人物或界面上方快速弹跳抖动，支持透明叠加，适合口播情绪点缀与趣味吐槽。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "视觉特效",
+        "手绘表情",
+        "情绪贴纸"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/fx/emote-pop.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-grease-pencil-mark",
+      "name": "Grease pencil marks · 蜡笔手绘圈点箭头批注",
+      "desc": "暖白油性蜡笔在定格或动态画面上画出带双线蜡感的不规则圆圈、倒刺箭头、叉号与下划线，默认透明叠加，适合纪录片举证与战术截图圈重点。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "箭头",
+        "划线",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/fx/grease-pencil-mark.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-magnifier-loupe",
+      "name": "Magnifier reading loupe · 玻璃阅读放大镜游走聚焦",
+      "desc": "轻薄圆形玻璃镜片带阻尼跟随游走于文本或界面截图之上，呈微凸球面放大与棱镜边缘色散，支持纯镜片叠加，适合细小条款导读与界面细节特写。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "放大",
+        "文字",
+        "视觉特效"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/fx/magnifier-loupe.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-achievement-unlock",
+      "name": "Achievement unlock toast · 成就解锁徽章弹窗横幅",
+      "desc": "圆形徽章迸发火花弹出，横向展开成就标题、说明与积分签并扫过流光后收起，支持透明叠加，适合游戏高光、课程闯关与里程碑激励。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "文字",
+        "游戏画面",
+        "成就解锁",
+        "徽章弹窗"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/game/achievement-unlock.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-stopwatch-split-times",
+      "name": "Stopwatch with split times · 秒表分段计时快慢对比",
+      "desc": "大秒表与进度环飞转计时，每圈定格并在列表落入分段耗时条与差值，终点自动标绿最快圈、标红最慢圈，适合竞速测试与耗时拆解。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "分屏",
+        "文字",
+        "对比",
+        "卡点"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/game/stopwatch-split-times.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-blur-redact-region",
+      "name": "Blur / pixelate redact region · 录屏隐私马赛克模糊遮罩",
+      "desc": "在指定区域叠加磨砂模糊、像素马赛克或黑条遮罩，带四角准星与隐私锁标且可随动追踪，适合软件录屏脱敏隐藏账号密钥与人名。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "录屏",
+        "文字",
+        "仪表界面"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/blur-redact-region.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-click-ripple-markers",
+      "name": "Click ripple markers · 鼠标点击波纹轨迹标记",
+      "desc": "点击位置扩散同心涟漪并弹出单击、双击或右键时间戳标签，支持虚线串联前后操作轨迹并透明叠加，适合软件录屏演示与交互测试复盘。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "录屏",
+        "文字",
+        "仪表界面",
+        "点击波纹"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/click-ripple-markers.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-fact-check-meter",
+      "name": "Fact-check meter · 真伪核查指针仪表盖章",
+      "desc": "引述卡亮出待核查观点，分段真假仪表盘指针摆动指向得分档位，最后斜砸结论印章与简短解释，适合辟谣打假与传言求证科普。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "箭头",
+        "数据",
+        "文字",
+        "仪表界面"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/fact-check-meter.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-hand-drawn-arrow-callout",
+      "name": "Hand-drawn arrow callout · 手绘双线箭头指向批注",
+      "desc": "透明叠加层上手写标签弹出，双笔触手绘箭头自动绘出指向目标按钮或字段并带强调刻度，支持多步依序引导，适合软件录屏操作指引。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "箭头",
+        "录屏",
+        "文字",
+        "仪表界面"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/hand-drawn-arrow-callout.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-interview-name-super",
+      "name": "Interview name super · 人物访谈姓名头衔字幕条",
+      "desc": "双行人物姓名与头衔字幕条，内置色条深底、错位标签、细线与居中四种版式，支持透明叠加在实拍人像下三分之一处，适合访谈与纪录片。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "图片",
+        "文字",
+        "仪表界面"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/interview-name-super.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-location-time-stamp",
+      "name": "Location + time chyron · 地点时间打字机纪实角标",
+      "desc": "左下角主题色条展开并以光标打字印出地点、日期与实时时钟，附直播或档案小标且支持透明叠加，适合纪实报道、实地探访与定场镜头。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "文字",
+        "仪表界面",
+        "地点时间标"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/location-time-stamp.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-news-bug-source-tag",
+      "name": "News bug + source tag · 频道台标与资料出处角标",
+      "desc": "左上角常驻频道主题台标并按需滑出数据发布方与日期出处条，右上角附素材署名标签，支持透明叠加，适合数据引用溯源与合规版权标注。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "仪表界面",
+        "资料出处标"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/news-bug-source-tag.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-numbered-step-badges",
+      "name": "Numbered step badges · 录屏分步数字脉冲引导标",
+      "desc": "带脉冲波纹的序号徽章与步骤提示依次弹落在画面操作点，并以虚线路径自动串联，支持透明叠加，适合软件界面实操教学与分步拆解。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "图片",
+        "录屏",
+        "工作流"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/numbered-step-badges.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-poll-numbers-split",
+      "name": "Poll numbers split · 双选项民调占比误差对比",
+      "desc": "双色面板递增显示双方百分比，下方比例条切分份额、未决占比与斜线误差带并弹出胜负结论，适合民意调查、双方案测试与投票结果展示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "分屏",
+        "数据",
+        "对比",
+        "仪表界面"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/poll-numbers-split.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-scribble-circle-highlight",
+      "name": "Scribble circle highlight · 录屏手绘马克笔圈画高亮",
+      "desc": "马克笔在透明叠加层上自动绘出回环圆圈、下划线、手绘方框或荧光涂抹带并配手写标签，适合软件录屏圈画按钮、设置项与核心数值。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "划线",
+        "录屏",
+        "数据"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/scribble-circle-highlight.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-social-post-embed",
+      "name": "Social post embed · 社交媒体帖子动态点赞卡",
+      "desc": "无平台水印的通用社交帖卡片弹出，正文含重点高亮逐词显现，互动数递增并点亮红心动画，适合视频中引用用户评价、热门贴文与观点截图。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "图片",
+        "视频",
+        "划线"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/social-post-embed.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-tooltip-pointer",
+      "name": "Tooltip pointer · 脉冲信标气泡提示框导览",
+      "desc": "目标点位闪烁脉冲信标，带尖角指向的气泡卡片顺势弹出标题与讲解正文，支持按步骤计数轮换并透明叠加，适合软件界面导览与新手引导。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "箭头",
+        "录屏",
+        "工作流"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/hud/tooltip-pointer.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-choropleth-fill",
+      "name": "Choropleth fill (tile map + legend) · 网格区域热力填色图",
+      "desc": "抽象六边形或方块网格版图按数值大小逐区渐进填色，配数字递增、渐变图例与峰值标注，适合区域销量与市场普及率对比。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "对比",
+        "地图"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/map/choropleth-fill.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-mascot-thinking",
+      "name": "Mascot Pip thinking to idea · 机器人思考灵光乍现",
+      "desc": "胶囊机器人扶头沉思浮现圆点思考气泡，随后翻转为发光灯泡、天线亮起并欢快跃起，适合AI思考加载、提出疑问与灵光转折。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "切换",
+        "吉祥物",
+        "灵光一现",
+        "思考气泡"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/mascot/mascot-thinking.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-mascot-thumbs-up",
+      "name": "Mascot Pip thumbs up + confetti · 机器人点赞撒花庆祝",
+      "desc": "胶囊机器人蓄力起跳落地竖起大拇指，两侧礼花筒喷射彩纸并弹出夸赞气泡，适合任务完成、目标达成、答题正确与上线庆祝片尾。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "文字",
+        "吉祥物",
+        "点赞庆祝",
+        "礼花彩纸"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/mascot/mascot-thumbs-up.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-mascot-wave-hello",
+      "name": "Mascot Pip waves hello · 机器人挥手问候开场",
+      "desc": "可爱的胶囊机器人弹性现身，眨眼挥手并在对话气泡中逐字打出问候语，适合视频欢迎开场、新手引导主持与片尾挥手道别。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "视频",
+        "文字",
+        "吉祥物",
+        "挥手问候"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/mascot/mascot-wave-hello.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-lyric-timing",
+      "name": "Lyric timing lane (word + syllable sync) · 逐字音节对齐歌词轨",
+      "desc": "音频工作站风格的歌词时间轨，按演唱时长生成的词块滑过播放头并按音节逐段填色点亮，适合字幕校对展示与语音同步科普。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "文字",
+        "音乐可视化",
+        "逐字字幕",
+        "音节同步"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/music/lyric-timing.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-lyric-video",
+      "name": "Lyric video (karaoke + beat) · 重拍呼吸逐字歌词",
+      "desc": "粗黑可变字体排布大号歌词，未唱词以细描边等待并随人声速度实心填充，当前词亮橙色且随底鼓呼吸缩放，适合音乐宣发与歌唱字幕。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "视频",
+        "数据",
+        "文字",
+        "卡点"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/music/lyric-video.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-width-pressure-type",
+      "name": "Width pressure type (condensing slab) · 字宽压缩破框爆发",
+      "desc": "安全框内文字随底鼓不断收窄加粗并多层叠压成厚重字块，最终冲破安全线撑爆画幅且计数飙升，适合表现压力倍增与音乐高潮。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "卡点",
+        "音乐可视化"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/music/width-pressure-type.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-add-to-cart-fly",
+      "name": "Add to cart (thumbnail flies into cart) · 商品飞入购物车加购",
+      "desc": "点击商品卡片按钮后，商品缩略图沿抛物线飞入顶部购物车，触发晃动与角标数字加一跳动，适合电商带货与购买流程演示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "图片",
+        "工作流",
+        "产品展示"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/add-to-cart-fly.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-colorway-swap",
+      "name": "Colourway swap · 产品多配色色卡轮换",
+      "desc": "主体产品依次切换多种配色方案，背景圆盘与色号名称同步变色，底部色卡高亮当前选中款式，适合数码鞋服等多色单品展示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "划线",
+        "切换",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/colorway-swap.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-coupon-scratch-reveal",
+      "name": "Coupon scratch card reveal · 优惠券刮刮卡揭晓",
+      "desc": "硬币在银箔涂层上来回刮擦飞出碎屑，揭晓折扣码并绽放彩纸，随后点击复制按钮变为已复制，适合大促放券与抽奖福利预告。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "文字",
+        "产品展示",
+        "刮刮卡"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/coupon-scratch-reveal.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-delivery-tracker",
+      "name": "Delivery tracker (timeline + van on a route) · 物流货车路线追踪",
+      "desc": "街区地图上配送货车沿路线行驶拉出轨迹，配合状态时间轴逐级勾选与预计送达倒计时直至签收，适合外卖物流与订单追踪演示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "产品展示",
+        "物流追踪"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/delivery-tracker.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-feature-callout-orbit",
+      "name": "Feature callouts around a product · 产品环绕引线卖点卡",
+      "desc": "产品居中悬浮于虚线轨道环内，折线引线依次向外延伸并弹出功能卖点标签卡，适配横竖屏，适合新品发布与核心参数导览。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "文字",
+        "产品展示",
+        "卖点标注"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/feature-callout-orbit.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-flash-deal-timer-card",
+      "name": "Flash deal card (countdown + draining stock bar) · 限时秒杀倒计时商品卡",
+      "desc": "带秒杀角标、划线原价与折扣章的商品卡，倒计时跳动的同时库存条不断扣减变红并闪烁抢购键，适合直播秒杀与大促紧迫感营造。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "图片",
+        "划线",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/flash-deal-timer-card.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-order-confirmation",
+      "name": "Order confirmation receipt · 订单确认锯齿小票",
+      "desc": "打勾光效旁展开锯齿边购物小票，商品明细与税费逐行滑入并滚动汇总金额，最后浮现条形码，适合下单成功反馈与账单拆解。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "文字",
+        "产品展示",
+        "购物小票",
+        "订单确认"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/order-confirmation.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-price-tag-drop",
+      "name": "Price tag drop · 吊牌坠落划线降价",
+      "desc": "细绳悬挂的价格吊牌坠落摇摆定格，原价划线划掉后弹出醒目新价格并盖上自动计算的折扣印章，适合新品首发价与限时降价揭晓。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "划线",
+        "文字",
+        "卡点",
+        "产品展示"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/price-tag-drop.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-product-grid-filter",
+      "name": "Product grid with filter chips (re-flow) · 商品网格分类筛选",
+      "desc": "顶部筛选标签切换时，匹配商品卡片丝滑平移重排至新槽位，非匹配项缩小退场并更新数量，适合商城目录与分类检索功能演示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "切换",
+        "产品展示",
+        "商品网格"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/product-grid-filter.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-size-color-picker",
+      "name": "Size & colour variant picker · 商品尺码配色选择器",
+      "desc": "依次点击商品页的颜色色卡与尺码标签，主图实时变色、选中项高亮，价格翻滚更新并唤醒加购键，适合服饰详情页多规格演示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "划线",
+        "产品展示",
+        "规格选择"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/size-color-picker.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-spec-compare-table",
+      "name": "Spec comparison table · 多产品参数横评表",
+      "desc": "横向列出多款产品名称，参数行依次出现并为单行胜出者打勾，最后整列高亮总冠军并亮出徽章，适合竞品横评与套餐对比指南。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "划线",
+        "文字",
+        "对比",
+        "产品展示"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/spec-compare-table.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-sunburst-hero",
+      "name": "Sunburst hero (mid-century reveal) · 复古放射光产品亮相",
+      "desc": "半透明放射光束旋转铺开，米色圆盘与星芒闪烁衬托中心主体，旁侧印出复古双色主副标题，适合新品登场、获奖揭晓与复古片尾。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "图片",
+        "文字",
+        "产品展示"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/product/sunburst-hero.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-comet-pulse-guide",
+      "name": "Comet pulse guide · 彗星流光脉冲导引",
+      "desc": "炽白头部加渐变长尾的彗星光脉冲沿螺旋、圆环或电路路径按节拍疾驰，支持透明叠加，适合表现数据流转、充电能量与网络传输。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "划线",
+        "数据",
+        "文字",
+        "卡点"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/shape/comet-pulse-guide.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-ink-brush-stroke",
+      "name": "Ink brush stroke · 水墨毛笔飞白挥毫",
+      "desc": "宣纸上挥洒出墨腹微渗、笔尾干笔飞白的水墨笔触，内置弧线、下划线、圆相与竹叶或自定义路径，适合国风点缀与重点划线强调。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "划线",
+        "数据",
+        "文字",
+        "图形动画"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/shape/ink-brush-stroke.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-logo-reveal-liquid",
+      "name": "Logo reveal: liquid flood · 双色流体漫溢标志",
+      "desc": "粘稠双色液体携水滴从底部涌起漫满全屏，随后中央破开圆孔向外扩张，显露品牌标志与涟漪标语，适合饮品美妆与创意品牌片头。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "数据",
+        "文字",
+        "图形动画"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/shape/logo-reveal-liquid.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-agenda-list-slide",
+      "name": "Agenda list slide · 目录议程高亮幻灯片",
+      "desc": "大字标题列搭配右侧编号清单，高亮胶囊在条目间平滑游走，突出当前议题并压暗其余项，适合长视频章节导览、课程大纲与议程页。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "视频",
+        "划线",
+        "切换",
+        "数据"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/agenda-list-slide.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-blur-in-title",
+      "name": "Blur-in title card · 散焦锐化纪录片标题",
+      "desc": "宽字距标题各字符错落从虚焦中凝实锐化，下方浮现标语与分割线并支持散焦切换第二标题，适合纪录片片头与沉稳章节地名卡。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "图片",
+        "切换",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/blur-in-title.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-channel-intro-sting",
+      "name": "Channel intro sting (3 s) · 三秒几何碰撞频道头",
+      "desc": "三秒紧凑片头：五个几何色块卡点弹入坍缩闪光，色带横扫后频道名逐字重砸入场并滑入标语胶囊，适合自媒体固定片头与栏目过场。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "切换",
+        "文字",
+        "文字动画"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/channel-intro-sting.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-chapter-countdown",
+      "name": "Chapter countdown (3-2-1 ring) · 三二一圆环章节倒数",
+      "desc": "刻度圆环依次弹出三二一倒数并扫圈点亮刻度，归零时收成横线向两侧拉开，升起章节主副标题，适合长视频分段开场与教程切换。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "视频",
+        "切换",
+        "数据"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/chapter-countdown.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-chapter-header",
+      "name": "Chapter header · 分段进度章节题头",
+      "desc": "支持多阶段递进的编号章节题头，可选分段进度条、年代徽章卡或竖排地点签，清晰提示所处环节，适合分步教程与时间线测评。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "工作流",
+        "数据",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/chapter-header.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-cinematic-title-card",
+      "name": "Cinematic title card · 电影黑边漏光片名卡",
+      "desc": "电影黑边滑入，底图缓推并飘浮漏光与微尘，引题浮现后宽字距衬线片名从柔焦收紧清晰凝结，适合电影预告、纪录片与氛围感开场。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "卡片",
+        "图片",
+        "视频"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/cinematic-title-card.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-comic-burst",
+      "name": "Comic SFX burst · 美漫网点爆炸拟声词",
+      "desc": "冲击闪帧后弹性炸开锯齿网点星芒框，漫画拟声大字抖动沸腾，四周伴随速度线与冲击波环，适合搞笑暴击与综艺感音效弹窗强调。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "文字",
+        "文字动画",
+        "漫画拟声词"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/comic-burst.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-counting-objects",
+      "name": "Counting objects · 趣味图形十格阵点数",
+      "desc": "可爱笑脸图形逐个弹入十格计数阵，旁侧大数字同步递增，数完后全体挥手并撒花公布总数，适合少儿数学启蒙与数量认知视频。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "视频",
+        "数据",
+        "文字",
+        "文字动画"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/counting-objects.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-definition-card",
+      "name": "Definition card · 词典音标释义打字卡",
+      "desc": "仿词典词条卡片：展示大号词头、发音喇叭、音标与词性签，光标逐字打出核心释义并浮现斜体例句，适合专业术语科普与名词解释。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "文字",
+        "文字动画",
+        "词典释义"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/definition-card.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-end-card-credits",
+      "name": "End card credits · 片尾遮罩致谢信息卡",
+      "desc": "缓移风景画面底部渐显暗色遮罩，主标题、制作统计数据与署名带柔焦依次上浮后淡入黑场，适合作品片尾署名与行动号召收尾。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "图片",
+        "数据",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/end-card-credits.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-end-screen-cards",
+      "name": "End screen with video cards · 双视频推荐订阅片尾",
+      "desc": "含主标题、两个带缩略图与进度条的推荐视频卡槽，以及带旋转字环的圆形订阅按钮，适配横竖屏，适合长视频片尾导流与关注转化。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "分屏",
+        "卡片",
+        "视频",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/end-screen-cards.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-follower-milestone",
+      "name": "Follower milestone · 粉丝里程碑撒花致谢",
+      "desc": "计数器向目标里程碑攀升，进度条蓄满飘起爱心，达成瞬间迸发冲击波、光芒与彩纸并弹出感谢语，适合粉丝破万与销量突破庆祝。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "文字动画",
+        "粉丝里程碑"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/follower-milestone.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-glyph-orbit-logo",
+      "name": "Glyph-orbit logo build · 字符环绕汇聚标志头",
+      "desc": "散乱字符飞入环绕旋转，随后收敛解码为等宽品牌字标，外围绘出线框并在下方打出标语，适合科技品牌片头与极客风片尾锁定。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "文字",
+        "文字动画",
+        "字符环绕"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/glyph-orbit-logo.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-key-takeaway-highlight",
+      "name": "Key takeaway highlight · 荧光划重点总结卡片",
+      "desc": "文段中的关键短语被荧光笔依次涂亮，随后下方弹出带发光小灯泡的核心要点总结框与提炼结论，适合干货复盘、论文精读与课程小结。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "划线",
+        "切换",
+        "数据"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/key-takeaway-highlight.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-kinetic-captions",
+      "name": "Kinetic word captions · 逐词弹出高亮口播字幕",
+      "desc": "跟随人声节奏逐词干脆弹出的动态口播字幕，核心关键词自动垫上醒目实心高亮底框，适合竖屏口播短视频与快节奏知识解说。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "视频",
+        "划线",
+        "录屏"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/kinetic-captions.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-logo-reveal-lines",
+      "name": "Logo reveal: sweeping lines · 交错细线汇聚展标志",
+      "desc": "多根细线从两侧交替横扫并向中心合并为明亮中轴线，品牌标志从中轴展开并掠过流光与标语，适合现代简约频道片头与工作室收尾。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "文字",
+        "文字动画",
+        "线条汇聚"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/logo-reveal-lines.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-mask-rise-title",
+      "name": "Mask-rise title · 基线遮罩上浮章节字",
+      "desc": "带动态模糊的字母从基线遮罩下方利落升起，同步翻滚红色斜体序号并打出副标题，适合知识科普章节转场、方法论编号页与知性片头。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "图片",
+        "切换",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/mask-rise-title.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-news-strap",
+      "name": "News strap (broadcast lower third) · 新闻直播翻页下沿条",
+      "desc": "常驻新闻风底部字幕条，含分类黄签、主副标题与频道尾块，切换话题时文字垂直翻页且支持透明叠加，适合快讯播报与人物访谈铭牌。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "切换",
+        "文字",
+        "文字动画"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/news-strap.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-number-counter",
+      "name": "Number counter · 里程表滚轮数字计数",
+      "desc": "超大等宽数字以跳字或滚轮方式穿越关键数值节点，联动显示单位及压力、温度、百分比等衍生仪表读数，适合测速与增长数据看板。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "数据",
+        "文字",
+        "文字动画"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/number-counter.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-qa-slide",
+      "name": "Q&A slide · 问答思考气泡幻灯片",
+      "desc": "问题随问号徽章落定，回答卡先闪烁三个思考圆点再逐词浮现解答，支持多组问答轮播切换，适合常见答疑、访谈切片与顾虑拆解。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "切换",
+        "数据",
+        "文字",
+        "文字动画"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/qa-slide.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-quote-slide",
+      "name": "Quote slide · 大引号名人金句页",
+      "desc": "巨型强调色引号弹出后逐词或逐行浮现金句语录，底部滑入圆形头像及发言人姓名头衔，适合商业路演客户证言与访谈金句摘要页。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "圆头像",
+        "人物",
+        "卡片",
+        "图片"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/quote-slide.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-rundown-board",
+      "name": "Rundown board (today in this video) · 本期看点翻牌节目单",
+      "desc": "左侧大号日期标题升起，右侧带黄序号的看点条目逐拍翻转展开并扫光，片尾模式可逐行弹出打勾圆章，适合视频开场目录与结尾复盘。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "视频",
+        "切换",
+        "数据",
+        "文字"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/rundown-board.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-scene-tag",
+      "name": "Scene index tag · 毛玻璃角落场景铭牌",
+      "desc": "画面角落滑入毛玻璃胶囊标签，含场景序号、分割线与名称，停留后柔和淡出，支持透明直接叠加，适合作品集混剪与功能巡礼角标。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "录屏",
+        "数据",
+        "文字",
+        "文字动画"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/scene-tag.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-stamp-slam",
+      "name": "Stamp slam + keyword pop · 朱红印章重砸关键词",
+      "desc": "倾斜朱红橡胶印章重砸画面令原衬线标题模糊退隐，紧接着居中猛然弹出超大核心关键词，适合一锤定音亮结论与真伪裁决强调。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "图片",
+        "文字",
+        "文字动画",
+        "印章重砸"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/stamp-slam.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-typewriter-delete-retype",
+      "name": "Typewriter delete & retype · 打字退格多词轮换字",
+      "desc": "固定前半句后以真实按键节奏打出后缀词，停顿后退格删除改打下一短语，可含打错回删修正细节，适合提示词演示与多卖点轮换标题。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "文字",
+        "卡点",
+        "文字动画",
+        "退格重打"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/text/typewriter-delete-retype.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-comment-bubble-stream",
+      "name": "Comment bubble stream · 评论区气泡上滚瀑布流",
+      "desc": "带头像昵称与点赞徽章的评论气泡从底部逐条弹出，将旧评论向上推入渐变淡出区并实时累加条数，适合口碑见证、直播互动与弹幕热议场景。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "人物",
+        "文字",
+        "软件界面",
+        "评论滚动"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/ui/comment-bubble-stream.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-notification-stack",
+      "name": "Notification stack (iOS / macOS / Android / toast) · 多系统消息通知层叠弹窗",
+      "desc": "系统通知横幅弹性滑入并向后层叠压缩，每次到达同步弹出红色角标计数，支持桌面与手机锁屏等多种样式，适合爆单提醒、消息涌入与社交背书。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "数据",
+        "文字",
+        "软件界面",
+        "消息通知"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/ui/notification-stack.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-planned-vs-heard-checklist",
+      "name": "Planned vs heard checklist · 计划与实际进度核对清单",
+      "desc": "深色里程碑清单随计时逐行勾选计划节点，并在实际触发时弹出带迷你声波的时间偏差红签，适合项目排期与实况复盘对比。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "文字",
+        "对比",
+        "软件界面",
+        "进度核对"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/ui/planned-vs-heard-checklist.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-poll-results-bars",
+      "name": "Poll results bars · 投票结果百分比条形揭晓",
+      "desc": "投票卡片自动敲入问题，各选项进度条依次充盈并滚动递增百分比与总票数，最终胜出项发光高亮、其余压暗，适合问卷调研与观众投票结果公布。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "划线",
+        "数据",
+        "软件界面"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/ui/poll-results-bars.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-success-check-burst",
+      "name": "Success / error check burst · 成功对勾与错误提示爆裂",
+      "desc": "圆形徽章弹出并描边绘出对勾，伴冲击光环、粒子爆开与提示上浮，亦支持错误叉号抖动与警告切换，适合支付与提交状态反馈。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "切换",
+        "文字",
+        "软件界面",
+        "成功对勾"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/ui/success-check-burst.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-three-column-features",
+      "name": "Three-column features · 三栏核心卖点图文展示页",
+      "desc": "主标题下并列三张特性卡，顶部自动绘制线性图标或载入配图，紧接小标题与简短说明，横屏分列竖屏堆叠，适合三大优势总结。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "卡片",
+        "图片",
+        "文字",
+        "软件界面"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/ui/three-column-features.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-toast-stack-loop",
+      "name": "Toast stack loop · 应用顶部气泡通知循环堆叠",
+      "desc": "带多状态图标的应用通知卡在线框底图上逐条滑入堆叠，底部倒计时条走完后依次滑出并无缝循环，适合交互反馈与通知机制演示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "文字",
+        "软件界面",
+        "气泡通知",
+        "消息堆叠"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/ui/toast-stack-loop.tsx",
+      "license": "MIT (Opus Motion)"
+    },
+    {
+      "code": "OP-typing-indicator-chat",
+      "name": "Chat with typing indicator · 正在输入跳点聊天气泡循环",
+      "desc": "聊天窗先跳动三颗正在输入圆点，随即变形展开为回复气泡，我方消息滑入推动对话自然上滚并循环，适合智能客服与对话助手演示。",
+      "category": "叙事组合配方",
+      "dimension": "2D",
+      "usage": "口播透明贴片",
+      "tags": [
+        "2D",
+        "文字",
+        "软件界面",
+        "正在输入",
+        "聊天窗口"
+      ],
+      "origin": "adapted",
+      "tier": "starter",
+      "template_path": "templates/2d-overlays/motions/ui/typing-indicator-chat.tsx",
+      "license": "MIT (Opus Motion)"
+    }
+  ],
+  "author": "司马涛肯 (KenFlow)",
+  "homepage": "https://kenflow.ai-yundian.com"
+}

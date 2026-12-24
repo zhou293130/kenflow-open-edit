@@ -1,0 +1,40 @@
+{
+  "title": "KenFlow_全自动口播示范计划_FFmpeg直出",
+  "aspect": "9:16",
+  "fps": 30,
+  "voiceover": "",
+  "bgm": "",
+  "subtitles": "",
+  "shots": [
+    {
+      "id": "hook_01",
+      "component": "SC-card-flip-reveal",
+      "dimension": "2.5D",
+      "duration": 3.2,
+      "theme": "dark",
+      "metric": "3分钟",
+      "headline": "放进原片，一句话全自动出成片",
+      "subtext": "自动去气口 + 100套开源动效源码 + 10个商用短音效"
+    },
+    {
+      "id": "point_02",
+      "component": "OP-planned-vs-heard-checklist",
+      "dimension": "2D",
+      "duration": 3.4,
+      "theme": "dark",
+      "metric": "100套",
+      "headline": "无框冲脸大字配透明贴片",
+      "subtext": "5选1口播节奏铁律，保留真人呼吸感"
+    },
+    {
+      "id": "cta_03",
+      "component": "SC-flying-words",
+      "dimension": "2.5D",
+      "duration": 3.0,
+      "theme": "dark",
+      "metric": "MIT开源",
+      "headline": "全套开源免费，不限剪辑次数",
+      "subtext": "作者：司马涛肯 · kenflow.ai-yundian.com"
+    }
+  ]
+}

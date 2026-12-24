@@ -1,0 +1,40 @@
+{
+  "title": "KenFlow 开源全自动剪辑 10 秒快速体验片",
+  "aspect": "16:9",
+  "fps": 30,
+  "voiceover": "",
+  "bgm": "",
+  "subtitles": "",
+  "shots": [
+    {
+      "id": "hook_01",
+      "component": "OP-bar-race",
+      "dimension": "2D",
+      "duration": 3.0,
+      "theme": "dark",
+      "metric": "1 句话",
+      "headline": "放进素材，一句话全自动出片",
+      "subtext": "KenFlow 开源免费版 · 100套动效源码 + 自动出片引擎"
+    },
+    {
+      "id": "depth_02",
+      "component": "SC-ink-press",
+      "dimension": "2.5D",
+      "duration": 3.5,
+      "theme": "dark",
+      "metric": "2D + 2.5D",
+      "headline": "2D 读数配 2.5D 立体景深升维",
+      "subtext": "告别呆板 PPT 感，核心结论段立刻拉开空间层次"
+    },
+    {
+      "id": "cta_03",
+      "component": "OP-bubble-scatter-grow",
+      "dimension": "2D",
+      "duration": 3.0,
+      "theme": "light",
+      "metric": "100套免费",
+      "headline": "全套开源免费，欢迎 Star 收藏",
+      "subtext": "作者：司马涛肯 · kenflow.ai-yundian.com"
+    }
+  ]
+}
